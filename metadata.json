@@ -1,0 +1,22 @@
+{
+  "name": "Daycare Coin",
+  "symbol": "DAYCARE",
+  "description": "Daycare Coin is a community-first Solana token powering the Juicy the Fox ecosystem. Built around persistence, humor, and long-term holders — no rush, no rugs.",
+  "image": "image.png",
+  "external_url": "https://t.me/MinnesotaDaycareCoin",
+  "attributes": [
+    {
+      "trait_type": "Ecosystem",
+      "value": "Juicy the Fox"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "image.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
